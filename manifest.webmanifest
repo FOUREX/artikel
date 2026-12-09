@@ -1,0 +1,30 @@
+{
+  "name": "Artikel Drill — der · die · das",
+  "short_name": "Artikel",
+  "description": "Тренажер німецької за «Schritte plus neu» і «Sicher!» (A1–B2): артиклі, множина, дієслова, минулий час, слова, граматика",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#12141a",
+  "theme_color": "#12141a",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./"
+}
