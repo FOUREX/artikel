@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#12141a">
 <title>Artikel Drill</title>
-<meta name="build" content="2026-12-09 22:51">
+<meta name="build" content="2026-12-09 22:53">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="icon" href="icon-192.png">
@@ -13166,6 +13166,7 @@ async function srvBase(fresh){
 }
 let srvState='';                                      // '' | 'ok' | 'key' (ключ не прийнято) | 'down'
 async function loadShared(){
+  if(STATIC_HOST){ srvState='down'; return false; }   // GitHub Pages: спільних слів там немає (лише serve.py)
   try{
     const base=await srvBase(); if(base===null){ srvState='down'; return false; }
     const r=await fetch(base+API_SHARED+'?t='+Date.now(),{cache:'no-store',headers:NGROK_SKIP});
