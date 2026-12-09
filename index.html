@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#12141a">
 <title>Artikel Drill</title>
-<meta name="build" content="2026-12-09 22:53">
+<meta name="build" content="2026-12-09 22:57">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="icon" href="icon-192.png">
@@ -13091,8 +13091,9 @@ if(!db.prog||typeof db.prog!=='object') db.prog={};
 if(!db.opts||typeof db.opts!=='object') db.opts={};
 const TOUCH=matchMedia('(pointer:coarse)').matches;
 db.opts=Object.assign({plural:true,auto:false,tags:null,showUa:'after',showPron:'after',
-                       delay:1500,collapse:false,mode:'quiz',ext:false,hints:true,weak:false,
-                       kind:'n',weakBy:null,hmax:3,oddOnly:false,prtq:'book',gram:true},db.opts||{});
+                       delay:1500,collapse:false,mode:'quiz',ext:false,hints:false,weak:false,
+                       kind:'n',weakBy:null,hmax:3,oddOnly:false,prtq:'book',gram:false},db.opts||{});
+/* типові значення ⚙ — як Сергій налаштував під себе на телефоні (2026-12-09): без підказок і без кроку Komparativ/відмінок */
 const DEFAULT_DECK='A1.1 L5. Mein Tag';             // тема, з якої починаємо
 if(!Array.isArray(db.opts.tags))                    // із старого одиничного вибору
   db.opts.tags = (db.opts.tag&&db.opts.tag!=='*') ? [db.opts.tag] : null;   // null = усі набори
