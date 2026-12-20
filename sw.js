@@ -15,7 +15,7 @@
    Тепер: (1) кожен наш запит несе ngrok-skip-browser-warning — попередження не з'являється;
    (2) у кеш потрапляє лише відповідь нашого serve.py (заголовок X-Artikel) без ngrok-error-code.
 */
-const BUILD = '2026-12-09T2257';
+const BUILD = '2026-12-20T2157';
 const CACHE = 'artikel-' + BUILD;
 const SHELL = ['./', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 const NET_TIMEOUT = 4000;
